@@ -1,39 +1,46 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Almabr - Animation</title>
   <style>
     body {
-      margin: 0;
       background-color: #000;
+      margin: 0;
+      height: 100vh;
       display: flex;
       flex-direction: column;
-      align-items: center;
       justify-content: center;
-      height: 100vh;
-      color: white;
+      align-items: center;
       font-family: sans-serif;
+      color: white;
+    }
+    h1 {
+      margin-bottom: 20px;
+      letter-spacing: 1px;
     }
     video {
-      width: 80%;
-      max-width: 800px;
+      width: 85%;
+      max-width: 900px;
       border-radius: 16px;
-      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+      box-shadow: 0 0 25px rgba(255,255,255,0.2);
     }
     img {
-      width: 150px;
-      margin-top: 20px;
+      width: 120px;
+      margin-top: 25px;
+      opacity: 0.8;
     }
   </style>
 </head>
 <body>
   <h1>Almabr</h1>
-  <video controls autoplay loop muted>
+
+  <video autoplay loop muted playsinline controls>
     <source src="rendercaja.mp4" type="video/mp4">
-    Tu navegador no soporta video.
+    Tu navegador no soporta el video.
   </video>
-  <img src="qr-code.png" alt="QR">
+
+  <img src="qr-code.png" alt="Código QR">
 </body>
 </html>
