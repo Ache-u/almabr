@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tequila Gift AR</title>
+  <title>Tequila Gift AR con Marcador</title>
   <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
   <script src="https://rawcdn.githack.com/AR-js-org/AR.js/3.3.2/aframe/build/aframe-ar.min.js"></script>
   <style>
@@ -33,7 +33,7 @@
   </style>
 </head>
 <body>
-  <!-- Texto descriptivo y botón -->
+  <!-- Texto y botón -->
   <div id="overlay">
     100% Agave azul Tequilana Weber<br>
     Elaborado Con Agave Azul de la Región de Tequila Jalisco<br>
@@ -42,10 +42,14 @@
     <a href="http://www.tequilagiftmex.com">Visitar Sitio</a>
   </div>
 
-  <!-- Escena AR -->
-  <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
-    <a-image src="botella.png" position="0 0 -2" scale="1 1 1"></a-image>
+  <!-- Escena AR con marcador -->
+  <a-scene embedded arjs="trackingMethod: best; sourceType: webcam; debugUIEnabled: false;">
+    <!-- Marcador tipo patrón (puedes generar uno en https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html) -->
+    <a-marker type="pattern" url="marker.patt">
+      <!-- Imagen flotando sobre el marcador -->
+      <a-image src="botella.png" position="0 0 0" scale="1 1 1"></a-image>
+    </a-marker>
+    <a-entity camera></a-entity>
   </a-scene>
 </body>
 </html>
-
