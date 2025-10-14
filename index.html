@@ -3,44 +3,75 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Almabr - Animation</title>
+  <title>Tequila Gift</title>
   <style>
     body {
-      background-color: #000;
       margin: 0;
-      height: 100vh;
+      padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: flex-start;
       align-items: center;
+      background-color: #000;
+      color: #fff;
       font-family: sans-serif;
-      color: white;
+      text-align: center;
+      min-height: 100vh;
     }
-    h1 {
-      margin-bottom: 20px;
-      letter-spacing: 1px;
-    }
-    video {
-      width: 85%;
-      max-width: 900px;
-      border-radius: 16px;
-      box-shadow: 0 0 25px rgba(255,255,255,0.2);
-    }
+
     img {
-      width: 120px;
-      margin-top: 25px;
-      opacity: 0.8;
+      max-width: 90%;
+      height: auto;
+      margin: 20px 0;
+    }
+
+    .texto {
+      max-width: 90%;
+      text-align: left;
+      line-height: 1.6;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .texto p {
+      margin-bottom: 15px;
+    }
+
+    a.button {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #f90;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      transition: 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #ff0;
+    }
+
+    @media (max-width: 480px) {
+      .texto {
+        font-size: 0.9rem;
+      }
+      a.button {
+        padding: 10px 20px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>Almabr</h1>
+  <img src="Tequila Gift.png" alt="Tequila Gift">
 
-  <video autoplay loop muted playsinline controls>
-    <source src="rendercaja.mp4" type="video/mp4">
-    Tu navegador no soporta el video.
-  </video>
-
-  <img src="qr-code.png" alt="Código QR">
-</body>
-</html>
+  <div class="texto">
+    <p>100% Agave azul Tequilana Weber</p>
+    <p>Elaborado Con Agave Azul de la Región de Tequila, Jalisco</p>
+    <p>Nos Enorgullecemos en Ofrecerte un Tequila Extra Añejo de la más Alta Calidad. Destilado con Pasión y Entrega.</p>
+    <p>Nuestra Pasión por la Autenticidad y la Excelencia nos ha llevado a Obtener la Certificación NOM-006-SCFI-2012, Que Garantiza que Nuestro tequila es 100% de Agave Azul.</p>
+    <p><strong>Cocimiento:</strong> Las Piñas de Agave Son Cocidas en Hornos de Mampostería Para Asegurar la Correcta Cocción con un Reposo de 18 a 24 Horas.</p>
+    <p><strong>Molienda:</strong> Una Vez Cocido La Piña de Agave, Se Exprime En Un Molino de Pasos, Donde La Calidad del Mosto es Monitoreada.</p>
+    <p><strong>Fermentación:</strong> El Mosto Es Fermentado en tanques de Acero inoxidable, Generando Las Notas Aromáticas que nos Caracterizan.</p>
+    <p><strong>Destilación:</strong> Realizamos una Triple
